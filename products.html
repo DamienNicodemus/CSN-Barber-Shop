@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CSNCUT – Our Products</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="products">
+
+<script>
+// If a photo is not found, try other likely folders and file names.
+function findPhoto(img, n) {
+  const paths = [];
+  for (const folder of ['products/', 'products/products/', 'Products/', 'images/', ''])
+    for (const name of ['product', 'Product'])
+      for (const ext of ['jpeg', 'jpg', 'JPG', 'png'])
+        paths.push(folder + name + n + '.' + ext);
+  const next = Number(img.dataset.try || 0);
+  img.dataset.try = next + 1;
+  if (next < paths.length) img.src = paths[next];
+  else { img.onerror = null; img.alt = 'Photo not found: products/product' + n + '.jpeg'; }
+}
+</script>
+
+<main>
+  <section class="max-w-5xl mx-auto px-4 pt-10 pb-16">
+    <h1 class="text-2xl font-bold text-center">Our Products</h1>
+    <p class="text-center text-sm text-neutral-400 mt-1 mb-6">Hairstyles you can ask for at the shop. Ask your barber which one suits you.</p>
+
+    <div id="carTrack" class="car-track" tabindex="0" role="region" aria-label="Hairstyle photos">
+      <figure class="car-item card">
+        <div class="car-photo" style="aspect-ratio:3/4">
+          <img src="products/product1.jpeg" onerror="findPhoto(this,1)" alt="Curtain Hair (No Beard)" style="object-fit:contain">
+        </div>
+      </figure>
+      <figure class="car-item card">
+        <div class="car-photo" style="aspect-ratio:3/4">
+          <img src="products/product2.jpeg" onerror="findPhoto(this,2)" alt="Taper Fade (Trimmed Beard)" style="object-fit:contain">
+        </div>
+      </figure>
+      <figure class="car-item card">
+        <div class="car-photo" style="aspect-ratio:3/4">
+          <img src="products/product3.jpeg" onerror="findPhoto(this,3)" alt="French Crop (No Beard)" style="object-fit:contain">
+        </div>
+      </figure>
+      <figure class="car-item card">
+        <div class="car-photo" style="aspect-ratio:3/4">
+          <img src="products/product4.jpeg" onerror="findPhoto(this,4)" alt="Messy Hair (Trimmed Beard)" style="object-fit:contain">
+        </div>
+      </figure>
+      <figure class="car-item card">
+        <div class="car-photo" style="aspect-ratio:3/4">
+          <img src="products/product5.jpeg" onerror="findPhoto(this,5)" alt="Skin Fade (No Beard)" style="object-fit:contain">
+        </div>
+      </figure>
+      <figure class="car-item card">
+        <div class="car-photo" style="aspect-ratio:3/4">
+          <img src="products/product6.jpeg" onerror="findPhoto(this,6)" alt="Curly Hair (No Beard)" style="object-fit:contain">
+        </div>
+      </figure>
+      <figure class="car-item card">
+        <div class="car-photo" style="aspect-ratio:3/4">
+          <img src="products/product7.jpeg" onerror="findPhoto(this,7)" alt="Quiff (Trimmed Beard)" style="object-fit:contain">
+        </div>
+      </figure>
+      <figure class="car-item card">
+        <div class="car-photo" style="aspect-ratio:3/4">
+          <img src="products/product8.jpeg" onerror="findPhoto(this,8)" alt="Classic Fade (No Beard)" style="object-fit:contain">
+        </div>
+      </figure>
+      <figure class="car-item card">
+        <div class="car-photo" style="aspect-ratio:3/4">
+          <img src="products/product9.jpeg" onerror="findPhoto(this,9)" alt="Low Fade (Trimmed Beard)" style="object-fit:contain">
+        </div>
+      </figure>
+      <figure class="car-item card">
+        <div class="car-photo" style="aspect-ratio:3/4">
+          <img src="products/product10.jpeg" onerror="findPhoto(this,10)" alt="Side Part (No Beard)" style="object-fit:contain">
+        </div>
+      </figure>
+      <figure class="car-item card">
+        <div class="car-photo" style="aspect-ratio:3/4">
+          <img src="products/product11.jpeg" onerror="findPhoto(this,11)" alt="Buzz Cut (Trimmed Beard)" style="object-fit:contain">
+        </div>
+      </figure>
+      <figure class="car-item card">
+        <div class="car-photo" style="aspect-ratio:3/4">
+          <img src="products/product12.jpeg" onerror="findPhoto(this,12)" alt="Textured Crop (Trimmed Beard)" style="object-fit:contain">
+        </div>
+      </figure>
+    </div>
+
+    <div class="flex items-center justify-center gap-5 mt-5">
+      <button type="button" id="carPrev" class="car-btn" aria-label="Previous products">‹</button>
+      <p id="carCount" class="text-sm text-neutral-300 w-24 text-center" aria-live="polite"></p>
+      <button type="button" id="carNext" class="car-btn" aria-label="Next products">›</button>
+    </div>
+  </section>
+</main>
+
+<script src="common.js"></script>
+<script src="clock.js"></script>
+<script src="products.js"></script>
+</body>
+</html>

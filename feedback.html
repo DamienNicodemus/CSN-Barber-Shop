@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CSNCUT – Customer Feedback</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="feedback">
+
+<main>
+  <section class="max-w-3xl mx-auto px-4 pt-10 pb-16 space-y-4">
+    <div class="text-center">
+      <h1 class="text-2xl font-bold">Customer Feedback</h1>
+      <p class="text-sm text-neutral-400 mt-1">See what customers say about our barbers.</p>
+    </div>
+
+    <div class="card p-5">
+      <h2 class="font-semibold mb-3">Leave your feedback</h2>
+      <p id="fbNotice" class="text-sm text-neutral-400"></p>
+      <button id="fbLogin" class="hidden mt-3 px-4 py-2 rounded-md bg-amber-500 text-black font-semibold">Log in</button>
+      <a id="fbBook" href="services.html" class="hidden mt-3 inline-block px-4 py-2 rounded-md bg-amber-500 text-black font-semibold">Book a barber</a>
+      <div id="fbForm" class="hidden space-y-3">
+        <div class="grid sm:grid-cols-2 gap-3">
+          <label class="text-sm text-neutral-400">Barber
+            <select id="fbBarber" class="inp mt-1"></select></label>
+          <label class="text-sm text-neutral-400">Rating
+            <select id="fbRating" class="inp mt-1">
+              <option value="5">★★★★★ Excellent</option>
+              <option value="4">★★★★ Good</option>
+              <option value="3">★★★ Okay</option>
+              <option value="2">★★ Poor</option>
+              <option value="1">★ Bad</option>
+            </select></label>
+        </div>
+        <textarea id="fbText" class="inp" rows="3" maxlength="300" placeholder="Tell us about your visit" aria-label="Your feedback"></textarea>
+        <p id="fbMsg" class="text-sm min-h-5" role="status"></p>
+        <button id="fbSend" class="w-full py-3 rounded-md bg-amber-500 text-black font-bold hover:bg-amber-400">Submit Feedback</button>
+      </div>
+    </div>
+
+    <div class="flex items-center justify-between gap-3">
+      <p id="fbSummary" class="text-sm text-neutral-300"></p>
+      <select id="fbFilter" class="inp !w-auto" aria-label="Filter by barber"></select>
+    </div>
+    <div id="fbList" class="space-y-3"></div>
+  </section>
+</main>
+
+<script src="common.js"></script>
+<script src="clock.js"></script>
+<script src="feedback.js"></script>
+</body>
+</html>

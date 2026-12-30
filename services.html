@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CSNCUT – Services</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="services">
+
+<main>
+  <section class="max-w-3xl mx-auto px-4 pt-10 pb-16">
+    <h1 class="text-2xl font-bold text-center mb-6">Services and Booking</h1>
+    <div class="card p-5 space-y-6">
+      <div>
+        <h2 class="font-semibold mb-3"><span class="inline-grid place-items-center w-5 h-5 rounded-full bg-amber-500 text-black text-xs mr-2">1</span>Select Service</h2>
+        <div id="services" class="grid sm:grid-cols-2 gap-3"></div>
+      </div>
+      <div>
+        <h2 class="font-semibold mb-3"><span class="inline-grid place-items-center w-5 h-5 rounded-full bg-amber-500 text-black text-xs mr-2">2</span>Choose Barber</h2>
+        <div id="barbers" class="grid grid-cols-2 sm:grid-cols-4 gap-3"></div>
+      </div>
+      <div>
+        <h2 class="font-semibold mb-3"><span class="inline-grid place-items-center w-5 h-5 rounded-full bg-amber-500 text-black text-xs mr-2">3</span>Payment Method</h2>
+        <div id="payOpts" class="grid grid-cols-2 sm:grid-cols-4 gap-3"></div>
+        <div id="payExtra" class="mt-3"></div>
+      </div>
+      <div class="rounded-xl border border-neutral-800 p-4 bg-black/40">
+        <h2 class="font-semibold text-amber-500 mb-3">Booking Summary</h2>
+        <dl class="text-sm space-y-2">
+          <div class="flex justify-between"><dt class="text-neutral-400">Service</dt><dd id="sSvc"></dd></div>
+          <div class="flex justify-between"><dt class="text-neutral-400">Barber</dt><dd id="sBar"></dd></div>
+          <div class="flex justify-between"><dt class="text-neutral-400">Date and time</dt><dd id="sWhen"></dd></div>
+          <div class="flex justify-between"><dt class="text-neutral-400">Duration</dt><dd id="sDur"></dd></div>
+          <div class="flex justify-between"><dt class="text-neutral-400">Payment</dt><dd id="sPay"></dd></div>
+        </dl>
+        <a id="pickTime" href="availability.html" class="block text-right text-sm text-amber-500 hover:text-amber-400 mt-2">Choose date and time</a>
+        <div class="flex justify-between font-bold border-t border-neutral-800 mt-3 pt-3"><span>Total price</span><span id="sTot" class="text-amber-500"></span></div>
+        <div class="grid sm:grid-cols-2 gap-2 mt-4">
+          <input id="cName" class="inp" placeholder="Your name" autocomplete="name">
+          <input id="cPhone" class="inp" placeholder="Phone number" autocomplete="tel" inputmode="tel">
+        </div>
+        <p id="bookMsg" class="text-sm mt-3 min-h-5" role="status"></p>
+        <button id="confirm" class="mt-2 w-full py-3 rounded-md bg-amber-500 text-black font-bold hover:bg-amber-400">Confirm Booking</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="common.js"></script>
+<script src="clock.js"></script>
+<script src="services.js"></script>
+</body>
+</html>

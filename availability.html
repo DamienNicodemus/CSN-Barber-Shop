@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CSNCUT – Check Availability</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="availability">
+
+<main>
+  <section class="max-w-3xl mx-auto px-4 pt-10 pb-14">
+    <h1 class="text-2xl font-bold text-center">Live Barber Schedule</h1>
+    <p class="text-center text-sm text-neutral-400 mt-1 mb-6">Select a date and barber to view open appointment slots.</p>
+    <div class="card p-5">
+      <div class="grid sm:grid-cols-2 gap-4">
+        <label class="text-sm text-neutral-400">Select barber
+          <select id="barberSel" class="inp mt-1"></select></label>
+        <label class="text-sm text-neutral-400">Select date
+          <input id="dateSel" type="date" class="inp mt-1"></label>
+      </div>
+      <div class="flex items-center justify-between mt-5 mb-3 text-sm">
+        <span id="slotTitle" class="text-neutral-300">Available slots</span>
+        <span class="text-xs text-neutral-400"><span class="dot !bg-amber-500"></span> Open &nbsp;<span class="dot"></span> Booked</span>
+      </div>
+      <div id="slots" class="grid grid-cols-3 sm:grid-cols-6 gap-2"></div>
+      <a id="continue" href="services.html" class="hidden mt-5 block text-center py-3 rounded-md bg-amber-500 text-black font-bold hover:bg-amber-400">Continue to booking</a>
+    </div>
+  </section>
+</main>
+
+<script src="common.js"></script>
+<script src="clock.js"></script>
+<script src="availability.js"></script>
+</body>
+</html>

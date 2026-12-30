@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CSNCUT – Contact Us</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="contact">
+
+<main>
+  <section class="max-w-5xl mx-auto px-4 pt-10 pb-16">
+    <h1 class="text-2xl font-bold text-center">Contact Us</h1>
+    <p class="text-center text-sm text-neutral-400 mt-1 mb-6">Visit the shop, call us, or send a message. Walk-ins welcome when a chair is free.</p>
+    <div class="grid md:grid-cols-5 gap-4">
+      <div class="md:col-span-2 space-y-3">
+        <div class="card p-4 flex gap-3">
+          <span class="text-amber-500" aria-hidden="true">📍</span>
+          <div class="w-full"><p class="text-xs text-neutral-400">Address</p>
+            <p class="text-sm">CSNCUT Barber Shop<br>Kota Samarahan, 94300 Sarawak, Malaysia</p></div>
+        </div>
+        <div class="card p-4 flex gap-3">
+          <span class="text-amber-500" aria-hidden="true">📞</span>
+          <div class="w-full"><p class="text-xs text-neutral-400">Phone / WhatsApp</p>
+            <a href="tel:+60123456789" class="text-sm hover:text-amber-500">+6012 345 6789</a></div>
+        </div>
+        <div class="card p-4 flex gap-3">
+          <span class="text-amber-500" aria-hidden="true">✉️</span>
+          <div class="w-full"><p class="text-xs text-neutral-400">Email</p>
+            <a href="mailto:hello@csncut.com" class="text-sm hover:text-amber-500">hello@csncut.com</a></div>
+        </div>
+        <div class="card p-4 flex gap-3">
+          <span class="text-amber-500" aria-hidden="true">🕘</span>
+          <div class="w-full"><p class="text-xs text-neutral-400">Opening hours</p>
+            <dl class="text-sm space-y-1"><div class="flex justify-between"><dt>Mon – Fri</dt><dd>9:00 AM – 7:00 PM</dd></div><div class="flex justify-between"><dt>Saturday</dt><dd>9:00 AM – 8:00 PM</dd></div><div class="flex justify-between"><dt>Sunday</dt><dd>Closed</dd></div></dl></div>
+        </div>
+        <div class="flex gap-2">
+          <a href="https://wa.me/" target="_blank" rel="noopener" class="flex-1 text-center py-2.5 rounded-md bg-amber-500 text-black font-semibold hover:bg-amber-400 text-sm">WhatsApp us</a>
+          <a id="dirLink" href="https://www.google.com/maps/dir/?api=1&destination=Kota+Samarahan,+Sarawak" target="_blank" rel="noopener" class="flex-1 text-center py-2.5 rounded-md border border-neutral-700 hover:border-amber-500 text-sm">Get directions</a>
+        </div>
+      </div>
+      <div class="md:col-span-3 mapwrap">
+        <iframe title="CSNCUT location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Kota+Samarahan,+Sarawak,+Malaysia&z=15&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="common.js"></script>
+<script src="clock.js"></script>
+</body>
+</html>
